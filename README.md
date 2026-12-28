@@ -2,6 +2,12 @@
 
 Visualizzatore di documenti offline per Android: PDF, DOCX, DOC, XLSX, XLS, CSV, TXT e XML — senza Internet, senza registrazione e senza pubblicità.
 
+<a href="https://play.google.com/store/apps/details?id=io.doccraftstudio.onedoc">
+  <img src="https://play.google.com/intl/en_us/badges/static/images/badges/it_badge_web_generic.png" height="80" alt="Disponibile su Google Play">
+</a>
+
+**[Scarica OneDoc da Google Play](https://play.google.com/store/apps/details?id=io.doccraftstudio.onedoc)**
+
 <p>
   <img src="play/screenshots/it/01_library.png" width="180" alt="Libreria">
   <img src="play/screenshots/it/02_pdf.png" width="180" alt="PDF">
