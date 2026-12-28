@@ -24,3 +24,8 @@ hs_err_pid*.log
 # Ключи подписи — только вне репозитория (C:\Users\elena\keys\), пароли — в ~/.gradle/gradle.properties
 *.jks
 *.keystore
+
+# Рабочие заметки и инструкции для Claude Code — только локально
+/CLAUDE.md
+/NEXT_STEPS.md
+/PROJECT_STATUS.md
